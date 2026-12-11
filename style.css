@@ -496,11 +496,16 @@ h1 {
   font-weight: 600;
 }
 
+.mini {
+  font-family: var(--mono); font-size: .78rem; font-weight: 500; color: var(--cable-ink);
+  text-transform: uppercase; letter-spacing: .08em; margin: 1.5rem 0 .6rem;
+}
+
 .shots {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
-  margin-top: 2.5rem;
+  margin-top: 1.75rem;
 }
 
 .shots img {
@@ -618,7 +623,7 @@ h1 {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 1.25rem;
-  margin-top: 1.25rem;
+  margin-top: 2rem;
 }
 
 .seminars figure {
@@ -646,20 +651,19 @@ h1 {
 /* ── Contact ── */
 .big-mail {
   display: inline-block;
-  font-family: var(--display);
-  font-weight: 800;
-  letter-spacing: -.03em;
-  font-size: clamp(1.6rem, 6vw, 3.6rem);
-  text-decoration: none;
-  color: var(--cable-ink);
-  border-bottom: 4px solid var(--pulse);
-  line-height: 1.15;
-  word-break: break-all;
+  font-family: var(--body);
+  font-weight: 500;
+  font-size: 1.25rem;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  text-decoration-color: var(--line);
+  overflow-wrap: anywhere;
 }
 
 .big-mail:hover {
-  background: var(--pulse);
-  color: #0B1220;
+  color: var(--cable-ink);
+  text-decoration-color: var(--cable);
 }
 
 .elsewhere {
